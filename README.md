@@ -9,8 +9,6 @@
 [![Android App](https://img.shields.io/badge/Android_App-MyRating-34A853?style=for-the-badge&logo=android&logoColor=white)](https://myrating.autos/about/app)
 [![YouTube](https://img.shields.io/badge/YouTube-MyRating-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@MyRating-autos)
 
-🚀 **Мы набираем команду:** тестировщики, SMM, видеомонтажёры, авторы и переводчики → [подробнее и отклик](https://myrating.autos/about/team)
-
 ---
 
 ## 💻 Чем я могу помочь (Services)
